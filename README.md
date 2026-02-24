@@ -1,4 +1,4 @@
-# free-for.dev (branch2 change1)
+# free-for.dev (branch2 change2))
 
 Developers and Open Source authors now have many services offering free tiers, but finding them all takes time to make informed decisions.
 
